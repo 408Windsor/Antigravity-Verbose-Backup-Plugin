@@ -1,0 +1,12 @@
+{
+  "name": "verbose-backup",
+  "displayName": "Verbose Backup",
+  "version": "1.0.0",
+  "description": "Automatic, permanent, timestamped pre-edit (.bak) and pre-delete (.deleted.bak) file backups with configurable storage location and skills to manage backup directories and restore any previous version.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "/set-backup-dir Set my backup directory to a central folder",
+    "/restore-backup List and restore a previous version of a file",
+    "Show my current verbose-backup storage location and recent backups"
+  ]
+}
