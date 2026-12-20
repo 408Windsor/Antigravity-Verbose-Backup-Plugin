@@ -53,9 +53,9 @@ agy-verbose-backup-plugin/
 ## Validate & Install Locally
 
 ```powershell
-git clone https://github.com/<your-username>/<your-repo>.git
-agy plugin validate --strict ./<your-repo>
-agy plugin install ./<your-repo>
+git clone https://github.com/408Windsor/Antigravity-Verbose-Backup-Plugin.git
+agy plugin validate --strict ./Antigravity-Verbose-Backup-Plugin
+agy plugin install ./Antigravity-Verbose-Backup-Plugin
 agy plugin enable verbose-backup
 ```
 
